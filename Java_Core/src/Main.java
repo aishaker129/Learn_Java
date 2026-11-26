@@ -54,60 +54,60 @@ void main(String[] args) {
     System.out.println(s.getName());
     System.out.println(s.getAge());
 
- isPrime(91);
+// isPrime(91);
 }
 
-        private boolean isPrime(int num) {
-            for(int i=2; i< num; i++){
-                if(num % i == 0){
-                    return false;
-                }
-            }
-            return true;
-        }
-
-        public static int sum(int ...a){
-    int sum = 0;
-    for(int i:a){
-        sum += i;
-    }
-    return sum;
-}
-
-//public static Child upper(Child c){
-//     c.name = c.name.toUpperCase();
-//     return  c;
+//        private boolean isPrime(int num) {
+//            for(int i=2; i< num; i++){
+//                if(num % i == 0){
+//                    return false;
+//                }
+//            }
+//            return true;
+//        }
+//
+//        public static int sum(int ...a){
+//    int sum = 0;
+//    for(int i:a){
+//        sum += i;
+//    }
+//    return sum;
 //}
-
-public static String upper(String a){
-    return a.toUpperCase();
-}
-
-static void m(Character a){
-    System.out.println("Character " + a);
-}
-
-static void m(Integer a){
-    System.out.println("Integer "+a);
-}
-static void m(long a){
-    System.out.println("Long "+a);
-}
-
-static void m(float a){
-    System.out.println("Float "+a);
-}
-
-static void m(double a){
-    System.out.println("Double "+a);
-}
-
-// char-int-long-float-double/wrapper
-
-static void isPrime(int n){
- int cnt = 0;
- for(int i=1; i<= n/2; i++){
-  if(n%i==0) cnt++;
- }
-return cnt==1? 'Prime':'Not Prime';
-}
+//
+////public static Child upper(Child c){
+////     c.name = c.name.toUpperCase();
+////     return  c;
+////}
+//
+//public static String upper(String a){
+//    return a.toUpperCase();
+//}
+//
+//static void m(Character a){
+//    System.out.println("Character " + a);
+//}
+//
+//static void m(Integer a){
+//    System.out.println("Integer "+a);
+//}
+//static void m(long a){
+//    System.out.println("Long "+a);
+//}
+//
+//static void m(float a){
+//    System.out.println("Float "+a);
+//}
+//
+//static void m(double a){
+//    System.out.println("Double "+a);
+//}
+//
+//// char-int-long-float-double/wrapper
+//
+//static void isPrime(int n){
+// int cnt = 0;
+// for(int i=1; i<= n/2; i++){
+//  if(n%i==0) cnt++;
+// }
+//return cnt==1? 'Prime':'Not Prime';
+//}
